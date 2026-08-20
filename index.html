@@ -1,0 +1,1284 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Стратегические сессии для бизнеса от Натальи Михайловой</title>
+<meta name="description" content="Помогаем собственнику выйти из операционки и выстроить управление. Показываем, где теряются деньги и ресурсы. Синхронизируем команду вокруг конкретных задач. Фиксируем реалистичный план: кто, что и когда делает.">
+<link rel="canonical" href="https://mikhailova-strategic.ru">
+<meta name="yandex-verification" content="99b9432366211454">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mikhailova-strategic.ru">
+<meta property="og:title" content="Стратегические сессии для бизнеса от Натальи Михайловой">
+<meta property="og:description" content="Помогаем собственнику выйти из операционки и выстроить управление. Показываем, где теряются деньги и ресурсы. Фиксируем реалистичный план: кто, что и когда делает.">
+<meta property="og:image" content="/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#404A5D">
+<link rel="icon" href="/img/fav.png" sizes="152x152">
+<link rel="apple-touch-icon" href="/img/fav-270.png">
+
+<!-- Inter, свой хостинг. Variable-версия: один файл на все веса 100–900.
+     Урезано до латиницы и кириллицы, лицензия — fonts/OFL.txt -->
+<link rel="preload" href="/fonts/Inter-var.woff2" as="font" type="font/woff2" crossorigin>
+
+<!-- ВРЕМЕННО: картинки тянутся с tildacdn. После скачивания ассетов заменить
+     https://static.tildacdn.com/tildXXXX-.../file.png  →  /img/file.webp
+     Список всех 16 файлов — в brief.md -->
+
+<style>
+@font-face{
+  font-family:'Inter';
+  src:url('/fonts/Inter-var.woff2') format('woff2-variations'),
+      url('/fonts/Inter-var.woff2') format('woff2');
+  font-weight:100 900;
+  font-style:normal;
+  font-display:swap;
+}
+@font-face{
+  font-family:'Inter';
+  src:url('/fonts/Inter-var-italic.woff2') format('woff2-variations'),
+      url('/fonts/Inter-var-italic.woff2') format('woff2');
+  font-weight:100 900;
+  font-style:italic;
+  font-display:swap;
+}
+
+:root{
+  --dark:#404A5D;
+  --accent:#707F9C;
+  --gray-text:#535252;
+  --bg:#FBFBFB;
+  --bg-alt:#F4F6F8;
+  --card-gray:#E4E6EA;
+  --card-blue:#E8EBF3;
+  --cta:#E63900;
+  --line:#D9D9D9;
+  --container:1720px;
+  --pad:clamp(20px,2.2vw,32px);
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:82px;-webkit-text-size-adjust:100%}
+
+body{
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  font-size:16px;line-height:1.5;color:var(--dark);background:var(--bg);
+  overflow-x:hidden;-webkit-font-smoothing:antialiased;
+  font-optical-sizing:auto;
+}
+
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+
+.wrap{width:100%;max-width:var(--container);margin:0 auto;padding:0 var(--pad)}
+
+/* ---------- типографика ---------- */
+.eyebrow{
+  font-size:18px;line-height:28px;font-weight:400;color:var(--gray-text);
+  text-transform:uppercase;letter-spacing:.08em;margin-bottom:28px;
+}
+/* у Тильды на всех крупных заголовках letter-spacing:-4px —
+   в em это -.055 при 72px и -.068 при 59px, чтобы масштабировалось на мобилке */
+h1,h2{font-weight:500;line-height:.95;letter-spacing:-.055em}
+.h-display{
+  font-size:clamp(34px,5.6vw,72px);line-height:.903;letter-spacing:-.055em;
+  color:var(--dark);
+}
+.h-lead{
+  font-size:clamp(24px,3.1vw,39px);line-height:1;font-weight:400;
+  letter-spacing:-.005em;font-style:italic;color:var(--accent);margin-bottom:12px;
+}
+.h-section{
+  font-size:clamp(30px,4.4vw,59px);line-height:.97;letter-spacing:-.068em;
+  color:var(--dark);margin-bottom:38px;
+}
+.h-section .soft,.h-display .soft{color:var(--accent)}
+p{line-height:1.55}
+.muted{color:var(--gray-text)}
+
+/* ---------- кнопки ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;text-align:center;
+  border-radius:70px;transition:transform .25s var(--ease),background .25s,color .25s,box-shadow .25s;
+  will-change:transform;
+}
+.btn:active{transform:scale(.97)}
+
+.btn--sm{
+  background:var(--dark);color:#fff;font-size:14px;letter-spacing:.06em;
+  text-transform:uppercase;padding:12px 30px;
+}
+.btn--sm:hover{background:#4d5975;box-shadow:0 10px 26px rgba(64,74,93,.28);transform:translateY(-2px)}
+
+/* CTA в hero и в футере — тёмная, как в оригинале */
+.btn--cta{
+  background:var(--dark);color:#fff;font-size:16px;padding:20px 56px;
+  text-transform:uppercase;letter-spacing:.06em;
+}
+.btn--cta:hover{background:#4d5975;box-shadow:0 16px 36px rgba(64,74,93,.3);transform:translateY(-2px)}
+
+/* оранжевая — только в попапе заявки, как на Тильде */
+.btn--orange{
+  background:var(--cta);color:#fff;font-size:16px;padding:17px 54px;
+}
+.btn--orange:hover{background:#ff4409;box-shadow:0 14px 34px rgba(230,57,0,.32);transform:translateY(-2px)}
+
+.btn--outline{
+  border:2px solid var(--dark);color:var(--dark);font-weight:500;font-size:16px;
+  padding:16px 54px;text-transform:uppercase;letter-spacing:.04em;background:transparent;
+}
+.btn--outline:hover{background:var(--dark);color:#fff;transform:translateY(-2px)}
+
+.btn--solid{
+  background:var(--dark);color:#fff;font-size:15px;padding:15px 44px;
+  text-transform:uppercase;letter-spacing:.05em;
+}
+.btn--solid:hover{background:#4d5975;transform:translateY(-2px)}
+
+.btn--ghost-light{
+  border:2px solid #fff;color:#fff;font-size:14px;padding:14px 34px;
+  text-transform:uppercase;letter-spacing:.06em;
+}
+.btn--ghost-light:hover{background:#fff;color:var(--dark)}
+
+/* ---------- хедер ---------- */
+/* сверху шапка прозрачная, при скролле наливается фоном — как в оригинале */
+.hdr{
+  position:fixed;top:0;left:0;right:0;z-index:80;
+  background:rgba(251,251,251,0);
+  transition:background-color .3s linear,box-shadow .3s linear,backdrop-filter .3s linear;
+}
+.hdr.is-stuck{
+  background:rgba(251,251,251,.94);
+  backdrop-filter:blur(14px);
+  box-shadow:0 1px 0 rgba(0,0,0,.07);
+}
+.hdr__in{
+  max-width:var(--container);margin:0 auto;padding:0 var(--pad);height:80px;
+  display:flex;align-items:center;gap:34px;
+}
+.logo{
+  font-size:20px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;
+  color:var(--dark);white-space:nowrap;
+}
+.nav{display:flex;gap:26px;margin-left:12px}
+.nav a{
+  font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--dark);
+  position:relative;padding:4px 0;transition:color .2s;
+}
+.nav a::after{
+  content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--accent);
+  transition:width .3s var(--ease);
+}
+.nav a:hover::after,.nav a.is-active::after{width:100%}
+.nav a.is-active{color:var(--accent)}
+
+.hdr__side{margin-left:auto;display:flex;align-items:center;gap:12px}
+.soc{
+  width:36px;height:36px;border-radius:50%;background:var(--dark);
+  display:grid;place-items:center;transition:transform .25s var(--ease),background .25s;
+}
+.soc:hover{background:var(--accent);transform:translateY(-2px) rotate(-6deg)}
+.soc svg{width:17px;height:17px;fill:#fff}
+
+.burger{display:none;width:40px;height:40px;flex-direction:column;justify-content:center;gap:5px}
+.burger span{display:block;height:2px;background:var(--dark);border-radius:2px;transition:.3s var(--ease)}
+.burger.is-open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.is-open span:nth-child(2){opacity:0}
+.burger.is-open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- секции ---------- */
+.sec{padding:96px 0;border-top:1px solid var(--line);position:relative}
+.sec:first-of-type{border-top:none}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;position:relative}
+.split::before{
+  content:"";position:absolute;left:50%;top:-96px;bottom:-96px;width:1px;background:var(--line);
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;min-height:100svh;display:flex;align-items:stretch;
+  padding:0;overflow:hidden;
+  background:linear-gradient(143.64deg,#F4F6F8 55%,rgba(112,127,156,.34) 100%);
+}
+.hero .wrap{
+  position:relative;z-index:2;width:100%;
+  display:flex;flex-direction:column;padding-top:132px;padding-bottom:56px;
+}
+.hero__text{max-width:1040px}
+.hero__cta{margin-top:auto;padding-top:64px}
+.hero__sub{
+  display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:64px;
+  font-size:16px;color:var(--dark);max-width:740px;
+}
+/* фото прижато к правому краю окна и обрезано низом первого экрана */
+.hero__photo{
+  position:absolute;right:0;top:0;bottom:0;
+  width:min(44vw,640px);z-index:1;pointer-events:none;overflow:hidden;
+}
+.hero__photo img{
+  width:100%;height:100%;object-fit:cover;object-position:center top;
+}
+
+/* ---------- список выгод ---------- */
+.benefits{display:grid;gap:20px;font-size:17px}
+.benefits li{list-style:none;padding-left:0}
+.benefits b{color:var(--dark);font-weight:600}
+.figures{display:flex;gap:56px;margin-top:64px;flex-wrap:wrap}
+.figure__num{font-size:clamp(40px,5vw,68px);font-weight:500;color:var(--accent);line-height:1}
+.figure__cap{font-size:15px;color:var(--gray-text);margin-top:8px;max-width:16ch}
+.after-label{font-size:clamp(30px,4vw,52px);color:var(--dark);margin-bottom:6px}
+
+/* ---------- проблемы ---------- */
+.problems{display:grid;gap:26px;list-style:none}
+.problems li{
+  position:relative;padding-left:32px;font-size:17px;color:var(--dark);
+}
+.problems li::before{
+  content:"";position:absolute;left:0;top:9px;width:12px;height:12px;
+  background:var(--accent);clip-path:polygon(50% 100%,0 0,100% 0);
+}
+
+/* ---------- форматы (2 колонки) ---------- */
+.fmt__title{
+  font-size:clamp(28px,3.4vw,46px);font-weight:500;line-height:1.02;
+  color:var(--dark);margin-bottom:26px;
+}
+.fmt__title .soft{color:var(--accent);display:block}
+.fmt__body{font-size:16px;display:grid;gap:18px}
+.fmt__body h4{font-size:16px;font-weight:600;color:var(--accent);margin-bottom:4px}
+.fmt__body ul{padding-left:20px;display:grid;gap:6px}
+.price{font-size:20px;font-weight:600;color:var(--dark)}
+.price span{color:var(--accent)}
+.fmt__cta{margin-top:34px}
+
+/* ---------- отзывы ---------- */
+.slider{position:relative;margin-top:10px}
+.slider__track{
+  display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;
+  scrollbar-width:none;padding-bottom:8px;
+}
+.slider__track::-webkit-scrollbar{display:none}
+.rev{
+  flex:0 0 clamp(280px,46%,540px);scroll-snap-align:start;
+  background:var(--card-gray);border-radius:26px;padding:34px;
+  display:flex;flex-direction:column;gap:16px;
+}
+.rev__head{display:flex;gap:16px;align-items:center}
+.rev__ava{
+  width:64px;height:64px;border-radius:50%;background:var(--accent);flex:none;
+  object-fit:cover;object-position:center 18%;
+}
+.rev__co{font-size:19px;font-weight:500;line-height:1.2;color:var(--dark)}
+.rev__who{font-size:14px;color:var(--gray-text);margin-top:4px}
+.rev__txt{font-size:15.5px;line-height:1.6;display:grid;gap:12px}
+.slider__nav{position:absolute;right:0;top:-72px;display:flex;gap:10px}
+.slider__btn{
+  width:48px;height:48px;border-radius:50%;background:var(--accent);
+  display:grid;place-items:center;transition:.25s var(--ease);
+}
+.slider__btn:hover{background:var(--dark);transform:scale(1.07)}
+.slider__btn:disabled{opacity:.4;cursor:default;transform:none}
+.slider__btn svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:2}
+
+/* ---------- кейсы ---------- */
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.case{position:relative;min-height:430px;perspective:1600px;cursor:pointer}
+.case__inner{
+  position:absolute;inset:0;transform-style:preserve-3d;
+  transition:transform .8s var(--ease);
+}
+.case:hover .case__inner,.case.is-flipped .case__inner{transform:rotateY(180deg)}
+.case__face{
+  position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;
+  background:var(--dark);color:#fff;border-radius:28px;padding:34px;
+  display:flex;flex-direction:column;overflow:hidden;
+}
+.case__face--back{transform:rotateY(180deg)}
+.case__top{display:flex;align-items:center;gap:16px;margin-bottom:14px}
+.case__num{font-size:14px;opacity:.65;letter-spacing:.12em}
+.case__rule{flex:1;height:1px;background:rgba(255,255,255,.45)}
+.case__cat{font-size:clamp(24px,2.4vw,34px);font-weight:500}
+.case__txt{font-size:15px;line-height:1.6;display:grid;gap:14px;opacity:.94}
+.case__txt b{font-weight:600}
+.case__ico{margin-top:auto;align-self:flex-end;width:34px;opacity:.8;flex:none}
+.case:hover .case__face--front .case__ico{animation:spin .8s var(--ease)}
+@keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+
+/* ---------- форматы-карточки ---------- */
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:30px}
+.plan{
+  padding:34px 26px;text-align:center;display:flex;flex-direction:column;
+  align-items:center;gap:26px;border-right:1px solid var(--line);
+}
+.plan:last-child{border-right:none}
+.plan__ico{
+  width:56px;height:56px;border-radius:50%;background:#F0F1F3;flex:none;
+  display:grid;place-items:center;transition:transform .4s var(--ease),background .3s;
+}
+.plan:hover .plan__ico{transform:rotate(90deg) scale(1.08);background:var(--card-blue)}
+.plan__ico svg{width:24px;height:24px;fill:var(--dark)}
+.plan__name{font-size:22px;font-weight:400;color:var(--dark);line-height:1.25}
+.plan__meta{font-size:15px;color:var(--gray-text);margin-top:auto}
+.plan__meta b{display:block;font-weight:400;color:var(--dark);margin-top:4px}
+
+/* ---------- об эксперте ---------- */
+.expert{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;align-items:stretch}
+.expert__photo{border-radius:26px;overflow:hidden;grid-row:span 2;min-height:690px}
+.expert__photo img{width:100%;height:100%;object-fit:cover}
+.ecard{
+  border-radius:26px;padding:42px;display:flex;flex-direction:column;
+  justify-content:space-between;min-height:329px;
+  transition:transform .4s var(--ease),box-shadow .4s;
+}
+.ecard:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(64,74,93,.14)}
+.ecard--light{background:var(--card-blue)}
+.ecard--blue{background:var(--accent);color:#fff}
+.ecard__num{font-size:clamp(46px,5.4vw,76px);font-weight:500;line-height:.95;color:var(--dark)}
+.ecard--blue .ecard__num{color:#fff}
+.ecard__cap{font-size:16px;line-height:1.4;margin-top:14px;color:var(--gray-text)}
+.ecard--blue .ecard__cap{color:rgba(255,255,255,.92)}
+.ecard h3{font-size:30px;font-weight:400;margin-bottom:22px}
+.ecard ul{list-style:none;font-size:16px;line-height:1.75;margin-top:auto}
+.stat-row{display:flex;align-items:center;gap:18px}
+.stat-row .ecard__cap{margin-top:0}
+
+/* ---------- как я работаю ---------- */
+.howto{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:stretch}
+.howto__col{display:flex;flex-direction:column;justify-content:space-between;gap:60px}
+.howto__list{display:grid;gap:38px;font-size:clamp(18px,1.9vw,25px);line-height:1.35}
+.howto__list .soft{color:var(--accent)}
+.howto__photo{position:relative;overflow:hidden;border-radius:6px}
+.howto__photo img{
+  width:100%;transition:transform 1.1s var(--ease);
+}
+.howto__photo:hover img{transform:scale(1.04)}
+.sign{margin-top:18px;max-width:300px;margin-left:auto;margin-right:auto}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.faq__list{display:grid}
+.faq__item{border-bottom:1px solid var(--line)}
+.faq__q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:24px;
+  padding:26px 0;text-align:left;font-size:clamp(16px,1.4vw,19px);color:var(--dark);
+  transition:color .2s;
+}
+.faq__q:hover{color:var(--accent)}
+.faq__ico{position:relative;width:22px;height:22px;flex:none}
+.faq__ico::before,.faq__ico::after{
+  content:"";position:absolute;background:var(--dark);border-radius:2px;
+  transition:transform .35s var(--ease),background .2s;
+}
+.faq__ico::before{left:0;top:10px;width:22px;height:2px}
+.faq__ico::after{left:10px;top:0;width:2px;height:22px}
+.faq__item.is-open .faq__ico::after{transform:rotate(90deg)}
+.faq__item.is-open .faq__ico::before,.faq__item.is-open .faq__ico::after{background:var(--accent)}
+.faq__a{max-height:0;overflow:hidden;transition:max-height .45s var(--ease)}
+.faq__a p{padding:0 0 26px;font-size:16.5px;color:var(--gray-text);max-width:60ch}
+
+/* ---------- форма ---------- */
+.lead{background:#F7F8F9;border-top:1px solid var(--line)}
+.lead__head{
+  text-align:center;font-size:clamp(28px,3.9vw,52px);font-weight:500;line-height:1.06;
+  color:var(--dark);max-width:22ch;margin:0 auto 56px;
+}
+.lead__head .soft{color:var(--accent)}
+.lead__grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:stretch}
+.form-card{background:#EDEEEF;border-radius:30px;padding:44px}
+.form-card h3{font-size:26px;font-weight:400;color:var(--dark);margin-bottom:28px}
+.field{margin-bottom:16px}
+.field input,.field textarea{
+  width:100%;font:inherit;font-size:16px;color:var(--dark);
+  background:#fff;border:1px solid #E0E2E5;border-radius:14px;padding:17px 20px;
+  transition:border-color .25s,box-shadow .25s;
+}
+.field textarea{min-height:110px;resize:vertical}
+.field input::placeholder,.field textarea::placeholder{color:#9AA0AB}
+.field input:focus,.field textarea:focus{
+  outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(112,127,156,.16);
+}
+.field.is-error input,.field.is-error textarea{border-color:var(--cta)}
+.agree{display:flex;align-items:flex-start;gap:12px;margin:22px 0 26px;font-size:14.5px;color:var(--dark)}
+.agree input{width:20px;height:20px;flex:none;accent-color:var(--dark);margin-top:1px}
+.agree a{color:var(--accent);text-decoration:underline}
+.form-card .btn{width:100%;padding:19px;font-size:17px;text-transform:none;letter-spacing:0}
+.lead__photo{border-radius:30px;overflow:hidden}
+.lead__photo img{width:100%;height:100%;object-fit:cover}
+.form-note{margin-top:16px;font-size:14px;text-align:center;min-height:20px}
+.form-note.ok{color:#1E7A4B}
+.form-note.err{color:var(--cta)}
+
+/* ---------- футер ---------- */
+.ftr{background:var(--dark);color:#fff;padding:56px 0}
+.ftr__in{display:flex;align-items:center;gap:40px;flex-wrap:wrap}
+.ftr .logo{color:#fff}
+.ftr__nav{display:flex;gap:32px;flex-wrap:wrap;font-size:15px}
+.ftr__nav a{opacity:.85;transition:opacity .2s}
+.ftr__nav a:hover{opacity:1}
+.ftr__cta{margin-left:auto}
+
+/* ---------- модалка ---------- */
+.modal{
+  position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;
+  background:rgba(30,35,45,.55);backdrop-filter:blur(6px);
+  opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;
+}
+.modal.is-open{opacity:1;visibility:visible}
+.modal__box{
+  background:#fff;border-radius:28px;padding:44px;width:100%;max-width:520px;
+  max-height:92svh;overflow-y:auto;transform:translateY(26px) scale(.97);
+  transition:transform .4s var(--ease);
+}
+.modal.is-open .modal__box{transform:none}
+.modal__close{
+  position:absolute;top:24px;right:26px;width:42px;height:42px;border-radius:50%;
+  background:#fff;display:grid;place-items:center;font-size:22px;color:var(--dark);
+}
+.modal__box h3{font-size:26px;font-weight:500;margin-bottom:8px}
+.modal__box .sub{font-size:15px;color:var(--gray-text);margin-bottom:26px}
+.modal__box .btn{width:100%}
+
+/* ---------- анимация появления ---------- */
+/* Появление блоков — та же схема, что у Тильды на оригинале:
+   fadeinup / fadeinleft / fadeinright со сдвигом 100px, zoomin и чистый fadein.
+   Левая колонка выезжает слева, правая — справа, сходятся к разделителю. */
+.reveal{
+  opacity:0;will-change:transform,opacity;
+  transition:opacity var(--dur,1s) var(--ease) var(--dly,0s),
+             transform var(--dur,1s) var(--ease) var(--dly,0s);
+}
+.reveal[data-anim="up"]{transform:translateY(100px)}
+.reveal[data-anim="right"]{transform:translateX(-100px)}
+.reveal[data-anim="left"]{transform:translateX(100px)}
+.reveal[data-anim="zoom"]{transform:scale(.9)}
+.reveal[data-anim="fade"]{transform:none}
+.reveal.is-in{opacity:1;transform:none}
+
+.reveal[data-dur="8"]{--dur:.8s}
+.reveal[data-dur="15"]{--dur:1.5s}
+.reveal[data-dur="16"]{--dur:1.6s}
+.reveal[data-dur="17"]{--dur:1.7s}
+.reveal[data-dly="2"]{--dly:.2s}
+.reveal[data-dly="4"]{--dly:.4s}
+.reveal[data-dly="6"]{--dly:.6s}
+.reveal[data-dly="8"]{--dly:.8s}
+
+/* на узких экранах боковые выезды дают горизонтальный скролл — гасим сдвиг */
+@media (max-width:900px){
+  .reveal[data-anim="right"],.reveal[data-anim="left"]{transform:translateY(60px)}
+}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+
+/* ---------- адаптив ---------- */
+@media (max-width:1024px){
+  .cases{grid-template-columns:1fr}
+  .case{min-height:auto}
+  .plans{grid-template-columns:1fr 1fr}
+  .plan{border-bottom:1px solid var(--line)}
+  .plan:nth-child(2n){border-right:none}
+  .expert{grid-template-columns:1fr 1fr;gap:22px}
+  .expert__photo{grid-row:auto;min-height:440px}
+  .ecard{min-height:260px;padding:32px}
+  .hero__photo{width:min(46vw,420px)}
+}
+
+@media (max-width:900px){
+  .nav,.hdr__side .btn{display:none}
+  .burger{display:flex}
+  .hdr__in{height:72px;gap:16px}
+  .nav.is-open{
+    display:flex;position:fixed;inset:72px 0 auto;background:var(--bg);
+    flex-direction:column;gap:0;padding:20px 30px 30px;border-bottom:1px solid var(--line);
+  }
+  .nav.is-open a{padding:15px 0;font-size:16px;border-bottom:1px solid var(--line)}
+  .sec{padding:64px 0}
+  .split{grid-template-columns:1fr;gap:36px}
+  .split::before{display:none}
+  .hero{min-height:auto;padding:100px 0 0;display:block}
+  .hero__text{max-width:none}
+  .hero__sub{grid-template-columns:1fr;gap:20px;margin-top:36px}
+  .hero__photo{position:static;top:auto;width:min(82%,360px);margin:8px auto 0;overflow:visible}
+  .hero__photo img{height:auto;object-fit:contain}
+  .expert{grid-template-columns:1fr}
+  .expert__photo{min-height:380px}
+  .figures{gap:32px;margin-top:44px}
+  .howto,.faq,.lead__grid{grid-template-columns:1fr;gap:34px}
+  .howto__col{gap:34px}
+  .case{min-height:400px}
+  .case:hover .case__inner{transform:none}
+  .case.is-flipped .case__inner{transform:rotateY(180deg)}
+  .slider__nav{position:static;margin:0 0 22px;justify-content:flex-end}
+  .rev{flex-basis:86%}
+  .form-card{padding:30px 24px}
+  .modal__box{padding:32px 24px}
+  .ftr__in{gap:24px}
+  .ftr__cta{margin-left:0;width:100%}
+  .ftr__cta .btn{width:100%}
+}
+
+@media (max-width:560px){
+  .wrap{padding:0 20px}
+  .plans{grid-template-columns:1fr}
+  .plan{border-right:none}
+  .expert{grid-template-columns:1fr}
+  .btn--cta,.btn--outline{width:100%;padding-left:20px;padding-right:20px}
+}
+</style>
+</head>
+
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="hdr__in">
+    <a href="#top" class="logo">Наталия Михайлова</a>
+    <nav class="nav" id="nav">
+      <a href="#aboutme">Обо мне</a>
+      <a href="#cases">Кейсы</a>
+      <a href="#format">Формат</a>
+      <a href="#otzyvy">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="hdr__side">
+      <a href="https://t.me/Nataliya_Mikhailovaa" class="soc" target="_blank" rel="noopener" aria-label="Telegram">
+        <svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.7 19c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-4.9 9-8.1c.4-.3-.1-.5-.6-.2L6.2 12.8l-4.8-1.5c-1-.3-1-1 .2-1.5L20.6 2.5c.9-.3 1.6.2 1.3 1.8z"/></svg>
+      </a>
+      <a href="https://wa.clck.bar/79504996044" class="soc" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-3-.2-.3A8 8 0 1 1 12 20zm4.4-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6a9.3 9.3 0 0 0 3.6 3.2c1.7.7 1.7.5 2 .4.3 0 1.1-.4 1.3-.9.2-.5.2-.9.1-1z"/></svg>
+      </a>
+      <button class="btn btn--sm" data-open-modal>Запросить сессию</button>
+      <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero__text">
+        <div class="reveal" data-anim="zoom" data-dur="8">
+          <p class="h-lead">За 2 дня найдём,<br>где утекают деньги и сила компании</p>
+          <h1 class="h-display">И соберём план, как выйти в рост за 3−6 месяцев</h1>
+        </div>
+        <div class="hero__sub reveal" data-anim="up">
+          <p>Стратегические сессии для собственников бизнеса с оборотом от 60 млн ₽ в год и их команд</p>
+          <p>Без теории.<br>Только цифры, конкретный план и сроки.</p>
+        </div>
+      </div>
+      <div class="hero__cta reveal" data-anim="zoom" data-dur="8" data-dly="4">
+        <button class="btn btn--cta" data-open-modal>Обсудить сессию</button>
+      </div>
+    </div>
+    <div class="hero__photo reveal" data-anim="fade" data-dur="17">
+      <img src="https://static.tildacdn.com/tild3364-3532-4034-b239-326336616235/noroot.png"
+           alt="Наталия Михайлова" width="500" height="709" fetchpriority="high">
+    </div>
+  </section>
+
+  <!-- ЧТО ДАЁТ СЕССИЯ -->
+  <section class="sec" id="about">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <p class="eyebrow reveal" data-anim="up" data-dur="16">Что даёт стратегическая сессия</p>
+          <h2 class="h-section reveal" data-anim="up" data-dur="16">Что <span class="soft">вы получаете</span> после сессии</h2>
+          <p class="muted reveal" data-anim="right" data-dur="16" data-dly="2" style="max-width:44ch">
+            Когда бизнес растет, но прибыль не увеличивается, нужна не мотивация, а стратегия.
+          </p>
+        </div>
+        <div>
+          <ul class="benefits reveal" data-anim="up">
+            <li><b>Чёткий фокус</b>: какие направления закрыть, какие усилить</li>
+            <li><b>Понятный план действий</b> с приоритетами, сроками и ответственными</li>
+            <li><b>Согласованную команду</b>: люди понимают цели бизнеса и свою роль</li>
+            <li><b>Разгрузку собственника</b>: часть решений и задач переходит на управленцев</li>
+            <li><b>Измеримые ориентиры</b>: финансовые и нефинансовые KPI</li>
+          </ul>
+          <div class="reveal" data-anim="up" data-dur="16">
+            <p class="after-label" style="margin-top:56px">после:</p>
+            <div class="figures">
+              <div>
+                <div class="figure__num" data-count="27" data-prefix="+" data-suffix="%">+27%</div>
+                <div class="figure__cap">к прибыли за 3 месяца</div>
+              </div>
+              <div>
+                <div class="figure__num" data-count="95" data-prefix="+" data-suffix="%">+95%</div>
+                <div class="figure__cap">рост выполнения сроков</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:76px" class="reveal" data-anim="up">
+        <button class="btn btn--outline" data-open-modal>Хочу так же!</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПРОБЛЕМЫ -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <p class="eyebrow reveal" data-anim="right" data-dur="16">Проблемы предпринимателей</p>
+          <h2 class="h-section reveal" data-anim="right" data-dur="16">Возможно, вы узнаете свой бизнес...</h2>
+        </div>
+        <div>
+          <ul class="problems">
+            <li class="reveal" data-anim="up" data-dly="2">Выручка держится на одном уровне, хотя компания может расти. Нет фокуса на масштабируемых направлениях.</li>
+            <li class="reveal" data-anim="up" data-dly="4">При росте оборота маржа падает до 9−12%. Возникают кассовые разрывы 2−3 месяца. Овердрафты съедают прибыль.</li>
+            <li class="reveal" data-anim="up" data-dly="6">Команда топ-уровня есть, но решения принимает собственник. Руководители ждут «финального слова».</li>
+            <li class="reveal" data-anim="up" data-dly="8">Масштабирование тормозит отсутствие системы. Филиалы и направления работают разрозненно.</li>
+          </ul>
+        </div>
+      </div>
+      <div style="margin-top:70px" class="reveal" data-anim="zoom" data-dur="8" data-dly="4">
+        <button class="btn btn--outline" data-open-modal>Разберем вашу ситуацию за 15 минут</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ФОРМАТЫ РАБОТЫ -->
+  <section class="sec" id="format">
+    <div class="wrap">
+      <p class="eyebrow reveal" data-anim="right" data-dur="16">Форматы работы по моему Методу</p>
+      <div class="split" style="margin-top:20px">
+        <div class="reveal" data-anim="right" data-dur="16">
+          <h3 class="fmt__title">Личная <span class="soft">стратегическая сессия:</span></h3>
+          <div class="fmt__body">
+            <p>Калибровка собственника с бизнесом за 1 день (6–8 часов)</p>
+            <div>
+              <h4>Проблема:</h4>
+              <p>Решения не работают — бизнес не под твои драйверы.<br>Маржа 9–12%, касса рвётся, энергия на нуле.</p>
+            </div>
+            <div>
+              <h4>Что получаешь:</h4>
+              <ul>
+                <li>Диагностика мотивационных фильтров через цифры и процессы</li>
+                <li>Калибровка стратегии под твои ценности и внутренние маркеры</li>
+                <li>План на 3–6 мес: что масштабировать, что закрыть</li>
+              </ul>
+            </div>
+            <p>Результат: +25% прибыли за 3 мес за счёт энергии собственника, а не операционки.</p>
+            <p class="price"><span>Цена:</span> 150 000 ₽ (онлайн/офлайн)</p>
+          </div>
+          <div class="fmt__cta reveal" data-anim="zoom" data-dur="8" data-dly="4">
+            <button class="btn btn--outline" data-open-modal>Записаться на калибровку</button>
+          </div>
+        </div>
+
+        <div class="reveal" data-anim="left" data-dur="16" data-dly="2">
+          <h3 class="fmt__title">Корпоративная <span class="soft">стратегическая сессия:</span></h3>
+          <div class="fmt__body">
+            <p>Под твою задачу: антикризис, рост, масштабирование (2 дня, 3–8 топов)</p>
+            <div>
+              <h4>Как проходит (2 дня):</h4>
+              <ul>
+                <li>День 1: Диагностика по твоей задаче (цифры + процессы + команда)</li>
+                <li>День 2: Стратегия + дорожная карта с KPI и зонами ответственности</li>
+              </ul>
+            </div>
+            <p class="price"><span>Цена:</span> 350 000 ₽ (до 8 участников, онлайн/офлайн)</p>
+          </div>
+          <div class="fmt__cta reveal" data-anim="zoom" data-dur="8" data-dly="4">
+            <button class="btn btn--outline" data-open-modal>Назови задачу — под неё сессию</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ОТЗЫВЫ -->
+  <section class="sec" id="otzyvy">
+    <div class="wrap">
+      <p class="eyebrow reveal" data-anim="right" data-dur="16">Отзывы</p>
+      <h2 class="h-section reveal" data-anim="right" data-dur="16">Что <span class="soft">говорят</span> клиенты</h2>
+
+      <div class="slider reveal" data-anim="up" data-dur="16">
+        <div class="slider__nav">
+          <button class="slider__btn" data-slide="prev" aria-label="Назад">
+            <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="slider__btn" data-slide="next" aria-label="Вперёд">
+            <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+
+        <div class="slider__track" id="revTrack">
+          <article class="rev">
+            <div class="rev__head">
+              <img class="rev__ava" loading="lazy" width="64" height="64" alt=""
+                   src="https://static.tildacdn.com/tild6536-6338-4362-b964-393834623266/ChatGPT_Image_1__202.png">
+              <div>
+                <div class="rev__co">Строительная компания (B2B, 280 млн руб. оборот)</div>
+                <div class="rev__who">Александр П., собственник, Казань</div>
+              </div>
+            </div>
+            <div class="rev__txt">
+              <p>Задача: Антикризис — кассовые разрывы 90 дней, маржа упала до 7%.</p>
+              <p>Сессия: Диагностика портфеля проектов → закрытие 3 убыточных направления → перевод команды на 2 фокусных проекта</p>
+              <p>Результат: Кассовые разрывы сокращены до 30 дней, маржа 14% через 4 мес</p>
+            </div>
+          </article>
+
+          <article class="rev">
+            <div class="rev__head">
+              <img class="rev__ava" loading="lazy" width="64" height="64" alt=""
+                   src="https://static.tildacdn.com/tild3166-6634-4065-b032-353165623266/ChatGPT_Image_1__202.png">
+              <div>
+                <div class="rev__co">Производство металлоконструкций (B2B, 420 млн руб.)</div>
+                <div class="rev__who">Мария К., совладелец, Подмосковье</div>
+              </div>
+            </div>
+            <div class="rev__txt">
+              <p>Задача: Масштабирование — застряли на 400 млн, нет системы филиалов.</p>
+              <p>Сессия: Построена управленческая «пирамида» → KPI филиалов → единая CRM с централизованным ценообразованием.</p>
+              <p>Результат: Собственник вышел из операционки (−35 часов/неделя), оборот x1.8 за год (до 760 млн), маржа стабильно 16%.</p>
+            </div>
+          </article>
+
+          <article class="rev">
+            <div class="rev__head">
+              <img class="rev__ava" loading="lazy" width="64" height="64" alt=""
+                   src="https://static.tildacdn.com/tild3861-3630-4238-b062-336164633931/ChatGPT_Image_1__202.png">
+              <div>
+                <div class="rev__co">Сеть кофеен премиум (розница, 180 млн руб.)</div>
+                <div class="rev__who">Игорь С., собственник сети, Самара</div>
+              </div>
+            </div>
+            <div class="rev__txt">
+              <p>Задача: Рост. 70% клиентов «одноразовые», средний чек не растёт.</p>
+              <p>Сессия: Перестроен клиентский путь → внедрена триггерная программа лояльности → скрипты для бариста.</p>
+              <p>Результат: Средний чек +28% (с 320 до 410 руб.), доля повторных клиентов 45%, выручка +36% за полгода.</p>
+            </div>
+          </article>
+
+          <article class="rev">
+            <div class="rev__head">
+              <img class="rev__ava" loading="lazy" width="64" height="64" alt=""
+                   src="https://static.tildacdn.com/tild3239-3466-4763-a431-343439353265/ChatGPT_Image_5__202.png">
+              <div>
+                <div class="rev__co">Стоматологическая клиника (оборот 90 000 000 ₽ в год)</div>
+                <div class="rev__who">Марина Соколова, собственник клиники</div>
+              </div>
+            </div>
+            <div class="rev__txt">
+              <!-- TODO: вставить полный текст отзыва с оригинала -->
+              <p>Полная запись, 15 врачей, стабильный поток пациентов — а прибыль всего 8%. Разобрали экономику по врачам и услугам: часть процедур работала почти в ноль.</p>
+              <p>Пересобрали прайс, поменяли систему записи, сместили фокус на маржинальные направления — без роста рекламного бюджета и штата.</p>
+              <p>Через 4 месяца прибыль выросла до 13%.</p>
+            </div>
+          </article>
+
+          <article class="rev">
+            <div class="rev__head">
+              <img class="rev__ava" loading="lazy" width="64" height="64" alt=""
+                   src="https://static.tildacdn.com/tild3330-3838-4738-b936-376234363934/ChatGPT_Image_5__202.png">
+              <div>
+                <div class="rev__co">Производство металлоконструкций (оборот 280 000 000 ₽ в год)</div>
+                <div class="rev__who">Александр Крылов, собственник компании</div>
+              </div>
+            </div>
+            <div class="rev__txt">
+              <!-- TODO: вставить полный текст отзыва с оригинала -->
+              <p>За год оборот вырос на 23% и достиг 280 млн ₽, но денег на счетах не прибавлялось — постоянные кассовые разрывы.</p>
+              <p>На сессии разложили экономику по каждому направлению: часть контрактов съедала маржу. Пересобрали структуру расчётов, поменяли условия оплат, закрыли два убыточных направления.</p>
+              <p>Через 2 месяца маржа выросла на 4%.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- КЕЙСЫ -->
+  <section class="sec" id="cases">
+    <div class="wrap">
+      <p class="eyebrow reveal" data-anim="right" data-dur="16">Кейсы</p>
+      <h2 class="h-section reveal" data-anim="right" data-dur="16">Кейсы из разных <span class="soft">отраслей</span></h2>
+
+      <div class="cases">
+        <article class="case reveal" data-anim="left" data-dur="15" tabindex="0">
+          <div class="case__inner">
+            <div class="case__face case__face--front">
+              <div class="case__top"><span class="case__num">01</span><span class="case__rule"></span></div>
+              <h3 class="case__cat">Услуги B2B</h3>
+              <svg class="case__ico" viewBox="0 0 34 20" fill="none" stroke="#fff" stroke-width="1.4">
+                <path d="M1 10a9 9 0 0 1 9-9h14a9 9 0 0 1 0 18H10"/><polyline points="14 14 10 19 15 19"/>
+              </svg>
+            </div>
+            <div class="case__face case__face--back">
+              <div class="case__top"><span class="case__num">01</span><span class="case__rule"></span></div>
+              <div class="case__txt">
+                <p><b>До:</b> 80% рекламных лидов не конвертировались.</p>
+                <p><b>Сессия:</b> закрыли слабые каналы, усилили партнёров, перестроили продажи.</p>
+                <p><b>После:</b> те же продажи при бюджете 150 тыс. (экономия 150 тыс./мес).</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="case reveal" data-anim="left" data-dur="15" data-dly="2" tabindex="0">
+          <div class="case__inner">
+            <div class="case__face case__face--front">
+              <div class="case__top"><span class="case__num">02</span><span class="case__rule"></span></div>
+              <h3 class="case__cat">Строительство</h3>
+              <svg class="case__ico" viewBox="0 0 34 20" fill="none" stroke="#fff" stroke-width="1.4">
+                <path d="M1 10a9 9 0 0 1 9-9h14a9 9 0 0 1 0 18H10"/><polyline points="14 14 10 19 15 19"/>
+              </svg>
+            </div>
+            <div class="case__face case__face--back">
+              <div class="case__top"><span class="case__num">02</span><span class="case__rule"></span></div>
+              <div class="case__txt">
+                <p><b>До:</b> кассовые разрывы, директор «в операционке».</p>
+                <p><b>Сессия:</b> пересчитали себестоимость, передали рутину директору.</p>
+                <p><b>После:</b> кассовые разрывы закрыты, прибыль +18%.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="case reveal" data-anim="left" data-dur="15" data-dly="4" tabindex="0">
+          <div class="case__inner">
+            <div class="case__face case__face--front">
+              <div class="case__top"><span class="case__num">03</span><span class="case__rule"></span></div>
+              <h3 class="case__cat">Розница</h3>
+              <svg class="case__ico" viewBox="0 0 34 20" fill="none" stroke="#fff" stroke-width="1.4">
+                <path d="M1 10a9 9 0 0 1 9-9h14a9 9 0 0 1 0 18H10"/><polyline points="14 14 10 19 15 19"/>
+              </svg>
+            </div>
+            <div class="case__face case__face--back">
+              <div class="case__top"><span class="case__num">03</span><span class="case__rule"></span></div>
+              <div class="case__txt">
+                <p><b>До:</b> 3 магазина, продажи падают, текучка высокая.</p>
+                <p><b>Сессия:</b> план продаж, KPI, мотивация персонала.</p>
+                <p><b>После:</b> +22% к продажам за 2 мес., текучка снизилась в 2 раза.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ФОРМАТЫ -->
+  <section class="sec">
+    <div class="wrap">
+      <p class="eyebrow reveal" data-anim="right" data-dur="16">Форматы</p>
+      <h2 class="h-section reveal" data-anim="right" data-dur="16"><span class="soft">Оставьте заявку</span>, и в течение 24 часов мы согласуем формат и дату вашей стратегической сессии</h2>
+
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="rhomb" viewBox="0 0 24 24">
+          <path d="M12 0l4.2 4.2L12 8.4 7.8 4.2zM4.2 7.8L8.4 12l-4.2 4.2L0 12zM19.8 7.8L24 12l-4.2 4.2L15.6 12zM12 15.6l4.2 4.2L12 24l-4.2-4.2z"/>
+        </symbol>
+      </svg>
+
+      <div class="plans">
+        <div class="plan reveal" data-anim="up">
+          <div class="plan__ico"><svg><use href="#rhomb"/></svg></div>
+          <div class="plan__name">Персональная сессия</div>
+          <div class="plan__meta">Длительность<b>1 день</b></div>
+          <button class="btn btn--solid" data-open-modal>Выбрать</button>
+        </div>
+        <div class="plan reveal" data-anim="up" data-dly="2">
+          <div class="plan__ico"><svg><use href="#rhomb"/></svg></div>
+          <div class="plan__name">Корпоративная сессия</div>
+          <div class="plan__meta">Длительность<b>2 дня</b></div>
+          <button class="btn btn--solid" data-open-modal>Выбрать</button>
+        </div>
+        <div class="plan reveal" data-anim="up" data-dly="4">
+          <div class="plan__ico"><svg><use href="#rhomb"/></svg></div>
+          <div class="plan__name">Сопровождение</div>
+          <div class="plan__meta">Длительность<b>1-3 месяца</b></div>
+          <button class="btn btn--solid" data-open-modal>Выбрать</button>
+        </div>
+        <div class="plan reveal" data-anim="up" data-dly="6">
+          <div class="plan__ico"><svg><use href="#rhomb"/></svg></div>
+          <div class="plan__name">Выезд</div>
+          <div class="plan__meta">по всей России<b>Москва, Питер, Новосибирск и другие</b></div>
+          <button class="btn btn--solid" data-open-modal>Выбрать</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ОБ ЭКСПЕРТЕ -->
+  <section class="sec" id="aboutme">
+    <div class="wrap">
+      <p class="eyebrow reveal" data-anim="right" data-dur="16">Об эксперте</p>
+      <div class="expert">
+        <div class="expert__photo reveal" data-anim="zoom">
+          <img src="https://static.tildacdn.com/tild3735-3332-4366-b137-313931383965/photo_2026-03-05_08-.jpg"
+               alt="Наталия Михайлова на встрече с клиентом" loading="lazy" width="518" height="690">
+        </div>
+        <div class="ecard ecard--light reveal" data-anim="up" data-dly="2">
+          <div class="ecard__num">20+</div>
+          <div class="ecard__cap">лет предприниматель в твердой строительной нише</div>
+        </div>
+        <div class="ecard ecard--light reveal" data-anim="up" data-dly="4">
+          <div class="stat-row"><div class="ecard__num">14+</div><div class="ecard__cap">лет спикер</div></div>
+          <div class="stat-row"><div class="ecard__num">5+</div><div class="ecard__cap">бизнес наставник стратег</div></div>
+        </div>
+        <div class="ecard ecard--blue reveal" data-anim="up" data-dly="2">
+          <h3>Эксперт</h3>
+          <ul>
+            <li>СОЮЗ Строителей</li>
+            <li>Федерация ИЖС</li>
+            <li>Всероссийский жилищный конгресс</li>
+            <li>Стратегия Жизни</li>
+            <li>Бизнес-клубы Дубай, Москва, СПБ</li>
+          </ul>
+        </div>
+        <div class="ecard ecard--light reveal" data-anim="up" data-dly="4">
+          <h3>Квалификация</h3>
+          <ul>
+            <li>Сертифицированный международный коуч Level 1</li>
+            <li>Финансы и кредит</li>
+            <li>Менеджмент</li>
+            <li>Переговоры первых лиц</li>
+            <li>Креативный менеджмент</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- КАК Я РАБОТАЮ -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="howto">
+        <div class="howto__col">
+          <h2 class="h-section reveal" data-anim="right" data-dur="16" style="margin:0">Как я работаю</h2>
+          <div class="howto__list">
+            <p class="reveal" data-anim="up" data-dly="2">Работаю на <span class="soft">ваших</span> цифрах, а не на «средних по рынку».</p>
+            <p class="reveal" data-anim="up" data-dly="4">Убираю лишнее, фокус на то, что даёт <span class="soft">результат</span>.</p>
+            <p class="reveal" data-anim="up" data-dly="6">В конце сессии — <span class="soft">конкретный</span> план: кто, что и к какому сроку делает.</p>
+          </div>
+        </div>
+        <div class="reveal" data-anim="zoom">
+          <div class="howto__photo">
+            <img src="https://static.tildacdn.com/tild3333-6339-4634-b131-363064383731/untitled_4_of_20.jpg"
+                 alt="Наталия Михайлова за работой" loading="lazy" width="690" height="860">
+          </div>
+          <img class="sign" src="https://static.tildacdn.com/tild3836-3836-4166-b131-643863323163/_.png"
+               alt="Подпись: Наталия Михайлова" loading="lazy" width="300" height="70">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec">
+    <div class="wrap">
+      <p class="eyebrow reveal" data-anim="right" data-dur="16">FAQ</p>
+      <div class="faq">
+        <h2 class="h-section reveal" data-anim="right" data-dur="16" style="margin:0">Частые вопросы</h2>
+        <div class="faq__list reveal" data-anim="left" data-dur="16">
+          <div class="faq__item">
+            <button class="faq__q">А если результат будет «размытым»?<span class="faq__ico"></span></button>
+            <div class="faq__a"><p>В конце сессии есть план: конкретные шаги, сроки, ответственные.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q">Сколько людей участвует в корпоративной сессии?<span class="faq__ico"></span></button>
+            <div class="faq__a"><p>Обычно 5–10 ключевых участников.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q">Вы работаете только офлайн или можно онлайн?<span class="faq__ico"></span></button>
+            <div class="faq__a"><p>Оба формата. Выезд — по России (Москва, Питер, Екатеринбург, Новосибирск и другие города).</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q">У нас уже был консалтинг, это то же самое?<span class="faq__ico"></span></button>
+            <div class="faq__a"><p>Нет. Здесь нет отчёта «на полке» — работа идёт с вашей командой и конкретными цифрами.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ФОРМА -->
+  <section class="sec lead" id="contacts">
+    <div class="wrap">
+      <h2 class="lead__head reveal" data-anim="right" data-dur="16">Хотите, чтобы через 3 месяца компания работала по плану и приносила <span class="soft">больше прибыли</span>?</h2>
+
+      <div class="lead__grid">
+        <div class="form-card reveal" data-anim="up" data-dur="16">
+          <h3>Давайте обсудим вашу сессию</h3>
+          <form id="leadForm" novalidate>
+            <div class="field"><input type="text" name="name" placeholder="ФИО" required autocomplete="name"></div>
+            <div class="field"><input type="tel" name="phone" placeholder="+7 (000) 000-00-00" required autocomplete="tel" inputmode="tel"></div>
+            <div class="field"><input type="text" name="company" placeholder="Название компании" autocomplete="organization"></div>
+            <div class="field"><textarea name="message" placeholder="Расскажите о проблеме" rows="3"></textarea></div>
+            <label class="agree">
+              <input type="checkbox" name="agree" required>
+              <span>Я соглашаюсь с <a href="/privacy" target="_blank" rel="noopener">Политикой конфиденциальности</a></span>
+            </label>
+            <button type="submit" class="btn btn--solid">Отправить</button>
+            <div class="form-note" id="formNote" role="status"></div>
+          </form>
+        </div>
+
+        <div class="lead__photo reveal" data-anim="up" data-dur="16" data-dly="2">
+          <img src="https://static.tildacdn.com/tild6236-3366-4563-b634-333965316563/untitled_1_of_20.jpg"
+               alt="Наталия Михайлова" loading="lazy" width="700" height="700">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr__in">
+    <a href="#top" class="logo">Наталия Михайлова</a>
+    <nav class="ftr__nav">
+      <a href="#aboutme">Обо мне</a>
+      <a href="#cases">Кейсы</a>
+      <a href="#format">Формат</a>
+      <a href="#otzyvy">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+      <a href="/privacy">Политика конфиденциальности</a>
+    </nav>
+    <div class="ftr__cta">
+      <button class="btn btn--ghost-light" data-open-modal>Запросить стратегию</button>
+    </div>
+  </div>
+</footer>
+
+<!-- МОДАЛКА -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Заявка на сессию">
+  <div class="modal__box">
+    <button class="modal__close" data-close-modal aria-label="Закрыть">&times;</button>
+    <h3>Оставить заявку</h3>
+    <p class="sub">Свяжемся в течение 24 часов и согласуем формат и дату.</p>
+    <form id="modalForm" novalidate>
+      <div class="field"><input type="text" name="name" placeholder="ФИО" required autocomplete="name"></div>
+      <div class="field"><input type="tel" name="phone" placeholder="+7 (000) 000-00-00" required autocomplete="tel" inputmode="tel"></div>
+      <div class="field"><input type="text" name="company" placeholder="Название компании" autocomplete="organization"></div>
+      <div class="field"><textarea name="message" placeholder="Расскажите о проблеме" rows="3"></textarea></div>
+      <label class="agree">
+        <input type="checkbox" name="agree" required>
+        <span>Я соглашаюсь с <a href="/privacy" target="_blank" rel="noopener">Политикой конфиденциальности</a></span>
+      </label>
+      <button type="submit" class="btn btn--orange">Разобрать ситуацию за 15 минут</button>
+      <div class="form-note" id="modalNote" role="status"></div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* --- появление по скроллу --- */
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('is-in'); io.unobserve(e.target); }
+    });
+  }, {threshold:.12, rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  /* --- счётчики цифр --- */
+  var nums = document.querySelectorAll('[data-count]');
+  var numIo = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(!e.isIntersecting) return;
+      var el = e.target, target = +el.dataset.count, pre = el.dataset.prefix||'', suf = el.dataset.suffix||'';
+      var start = null, dur = 1100;
+      function step(ts){
+        if(!start) start = ts;
+        var p = Math.min((ts-start)/dur, 1);
+        el.textContent = pre + Math.round(target * (1-Math.pow(1-p,3))) + suf;
+        if(p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+      numIo.unobserve(el);
+    });
+  }, {threshold:.6});
+  nums.forEach(function(n){ numIo.observe(n); });
+
+  /* --- хедер: тень + активный пункт --- */
+  var hdr = document.getElementById('hdr');
+  var links = [].slice.call(document.querySelectorAll('.nav a'));
+  var targets = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+
+  function onScroll(){
+    hdr.classList.toggle('is-stuck', window.scrollY > 40);
+    var pos = window.scrollY + 140, active = -1;
+    targets.forEach(function(t,i){ if(t && t.offsetTop <= pos) active = i; });
+    links.forEach(function(a,i){ a.classList.toggle('is-active', i === active); });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* --- бургер --- */
+  var burger = document.getElementById('burger'), nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    burger.classList.toggle('is-open');
+    nav.classList.toggle('is-open');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ burger.classList.remove('is-open'); nav.classList.remove('is-open'); }
+  });
+
+  /* --- переворот карточек кейсов (тач + клавиатура) --- */
+  document.querySelectorAll('.case').forEach(function(card){
+    card.addEventListener('click', function(){ card.classList.toggle('is-flipped'); });
+    card.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); card.classList.toggle('is-flipped'); }
+    });
+  });
+
+  /* --- слайдер отзывов --- */
+  var track = document.getElementById('revTrack');
+  var prev = document.querySelector('[data-slide="prev"]');
+  var next = document.querySelector('[data-slide="next"]');
+
+  function step(){
+    var card = track.querySelector('.rev');
+    return card ? card.offsetWidth + 24 : 400;
+  }
+  function syncBtns(){
+    prev.disabled = track.scrollLeft < 12;
+    next.disabled = track.scrollLeft > track.scrollWidth - track.clientWidth - 12;
+  }
+  prev.addEventListener('click', function(){ track.scrollBy({left:-step(), behavior:'smooth'}); });
+  next.addEventListener('click', function(){ track.scrollBy({left: step(), behavior:'smooth'}); });
+  track.addEventListener('scroll', syncBtns, {passive:true});
+  syncBtns();
+
+  /* --- FAQ --- */
+  document.querySelectorAll('.faq__item').forEach(function(item){
+    var q = item.querySelector('.faq__q'), a = item.querySelector('.faq__a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('is-open');
+      document.querySelectorAll('.faq__item.is-open').forEach(function(o){
+        o.classList.remove('is-open');
+        o.querySelector('.faq__a').style.maxHeight = '';
+      });
+      if(!open){ item.classList.add('is-open'); a.style.maxHeight = a.scrollHeight + 'px'; }
+    });
+  });
+
+  /* --- модалка --- */
+  var modal = document.getElementById('modal');
+  function openModal(){
+    modal.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+    setTimeout(function(){ var f = modal.querySelector('input'); if(f) f.focus(); }, 320);
+  }
+  function closeModal(){
+    modal.classList.remove('is-open');
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('[data-open-modal]').forEach(function(b){ b.addEventListener('click', openModal); });
+  document.querySelectorAll('[data-close-modal]').forEach(function(b){ b.addEventListener('click', closeModal); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('is-open')) closeModal(); });
+
+  /* --- маска телефона --- */
+  function maskPhone(input){
+    input.addEventListener('input', function(){
+      var d = input.value.replace(/\D/g,'');
+      if(d[0] === '8') d = '7' + d.slice(1);
+      if(d[0] !== '7') d = '7' + d;
+      d = d.slice(0,11);
+      var out = '+7';
+      if(d.length > 1) out += ' (' + d.slice(1,4);
+      if(d.length >= 5) out += ') ' + d.slice(4,7);
+      if(d.length >= 8) out += '-' + d.slice(7,9);
+      if(d.length >= 10) out += '-' + d.slice(9,11);
+      input.value = out;
+    });
+    input.addEventListener('focus', function(){ if(!input.value) input.value = '+7 ('; });
+  }
+  document.querySelectorAll('input[type="tel"]').forEach(maskPhone);
+
+  /* --- отправка заявки --- */
+  /* ONREZA Edge Function: /api/lead → Telegram Bot API.
+     Токен бота и chat_id живут в переменных окружения на стороне функции. */
+  function bindForm(form, note){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+
+      var ok = true;
+      form.querySelectorAll('[required]').forEach(function(f){
+        var bad = f.type === 'checkbox' ? !f.checked : f.value.trim().length < 3;
+        var wrap = f.closest('.field') || f.closest('.agree');
+        if(wrap) wrap.classList.toggle('is-error', bad);
+        if(bad) ok = false;
+      });
+      if(!ok){ note.className = 'form-note err'; note.textContent = 'Заполните обязательные поля'; return; }
+
+      var btn = form.querySelector('button[type="submit"]');
+      var label = btn.textContent;
+      btn.disabled = true; btn.textContent = 'Отправляем...';
+      note.className = 'form-note'; note.textContent = '';
+
+      var data = Object.fromEntries(new FormData(form).entries());
+      data.page = location.pathname;
+
+      fetch('/api/lead', {
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body: JSON.stringify(data)
+      })
+      .then(function(r){ if(!r.ok) throw new Error('bad status'); return r.json().catch(function(){ return {}; }); })
+      .then(function(){
+        form.reset();
+        note.className = 'form-note ok';
+        note.textContent = 'Заявка отправлена. Свяжемся в течение 24 часов.';
+        if(window.ym) ym(102432026,'reachGoal','lead');
+        if(window._tmr) _tmr.push({type:'reachGoal', id:3649045, goal:'lead'});
+        setTimeout(function(){ if(modal.classList.contains('is-open')) closeModal(); }, 2200);
+      })
+      .catch(function(){
+        note.className = 'form-note err';
+        note.textContent = 'Не отправилось. Напишите в Telegram: @Nataliya_Mikhailovaa';
+      })
+      .finally(function(){ btn.disabled = false; btn.textContent = label; });
+    });
+  }
+  bindForm(document.getElementById('leadForm'), document.getElementById('formNote'));
+  bindForm(document.getElementById('modalForm'), document.getElementById('modalNote'));
+
+  /* --- открытие модалки по #popup:myform из старых ссылок --- */
+  if(location.hash === '#popup:myform') openModal();
+})();
+</script>
+
+<!-- Яндекс.Метрика -->
+<script>
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+(window, document,'script','https://mc.yandex.ru/metrika/tag.js', 'ym');
+ym(102432026, 'init', {ssr:true, webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/102432026" style="position:absolute;left:-9999px" alt=""></div></noscript>
+
+<!-- Top.Mail.Ru -->
+<script>
+var _tmr = window._tmr || (window._tmr = []);
+_tmr.push({id:"3649045", type:"pageView", start:(new Date()).getTime()});
+(function (d, w, id) {
+  if (d.getElementById(id)) return;
+  var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
+  ts.src = "https://top-fwz1.mail.ru/js/code.js";
+  var f = function () {var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);};
+  if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, false); } else { f(); }
+})(document, window, "tmr-code");
+</script>
+<noscript><div><img src="https://top-fwz1.mail.ru/counter?id=3649045;js=na" style="position:absolute;left:-9999px" alt="Top.Mail.Ru"></div></noscript>
+
+</body>
+</html>
